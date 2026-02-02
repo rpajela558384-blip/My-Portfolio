@@ -1,0 +1,146 @@
+/* Professional Portfolio Styles */
+
+/* Color Palette Variables */
+:root {
+  --dark-color: #2C3E50;
+  --light-color: #ECF0F1;
+  --primary-color: #3498DB;
+  --secondary-color: #E74C3C;
+  --white: #FFFFFF;
+  --black: #000000;
+}
+
+/* Global Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: var(--dark-color);
+  background-color: var(--white);
+}
+
+.container2 {
+  max-width: 500px;
+   margin: 0 auto;
+  padding: 15px;
+  border-bottom: var(--dark-color) 4px solid;
+}
+
+.img-fluid.rounded-3 {
+  border: var(--dark-color) 4px solid;
+}
+
+.card.h-100 {
+  transition: transform 0.3s ease;
+  border-left: var(--dark-color) 4px solid;
+}
+
+
+
+/* Responsive Breakpoints */
+
+/* Mobile (up to 576px) */
+@media (max-width: 576px) {
+  .hero {
+    padding: 2rem 0;
+
+  .skills,
+  .education {
+    text-align: center;
+  }
+  }
+
+  .hero .display-4 {
+    font-size: 2rem;
+  }
+
+  .hero .lead {
+    font-size: 1rem;
+  }
+
+  section {
+    padding: 2rem 0;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+
+  .navbar-nav {
+    text-align: center;
+  }
+
+  footer .container {
+    text-align: center;
+  }
+}
+
+/* Tablet (iPad - 577px to 992px) */
+@media (min-width: 577px) and (max-width: 992px) {
+  .hero .display-4 {
+    font-size: 2.5rem;
+  }
+
+  .hero .lead {
+    font-size: 1.1rem;
+  }
+
+  section {
+    padding: 2.5rem 0;
+  }
+
+  .card {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Desktop (993px and up) */
+@media (min-width: 993px) {
+  .hero {
+    padding: 5rem 0;
+  }
+
+  .hero .display-4 {
+    font-size: 3.5rem;
+  }
+
+  .hero .lead {
+    font-size: 1.3rem;
+  }
+
+  section {
+    padding: 4rem 0;
+  }
+
+  .card:hover {
+    transform: translateY(-8px);
+  }
+}
+
+/* Additional Utilities */
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem;
+}
+
+.py-5 {
+  padding: 3rem 0;
+}
+
+.bg-light {
+  background-color: var(--light-color) !important;
+}
+
+.bg-dark {
+  background-color: var(--dark-color) !important;
+}
